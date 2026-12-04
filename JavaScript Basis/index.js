@@ -50,7 +50,13 @@
 // console.log(a)
 // console.log(a.at(-1))
 
-let user_input = document.querySelector("#UserInput");
-user_input.style.borderRadius =  "10px";
+// let user_input = document.querySelector("#UserInput");
+// user_input.style.borderRadius =  "10px";
 
-console.log(user_input);
+// console.log(user_input);
+
+let user = {
+  "name": "NeuronEdge",
+  "Age": 17
+};
+console.log(user);
