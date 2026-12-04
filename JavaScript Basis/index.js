@@ -56,7 +56,8 @@
 // console.log(user_input);
 
 let user = {
-  "name": "NeuronEdge",
-  "Age": 17
+  name: "NeuronEdge",
+  age: 17
 };
-console.log(user);
+console.log(user.name);
+console.log(user.age)
