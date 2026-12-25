@@ -69,3 +69,9 @@ table caption{
   background-color: peachpuff;
   border: 1px solid black;
 }
+
+.container {
+  display: grid;
+  grid-template-columns: 50px 50px 50px;
+  grid-template-rows: 50px 50px;
+}
