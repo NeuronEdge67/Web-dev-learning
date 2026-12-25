@@ -57,3 +57,15 @@ table caption{
   font-weight: bolder;
   font-size: larger;
 }
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 75px 75px 75px;
+  grid-template-rows: 75px 75px;
+  gap: 32px;
+}
+
+.card {
+  background-color: peachpuff;
+  border: 1px solid black;
+}
